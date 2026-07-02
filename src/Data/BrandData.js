@@ -21,7 +21,7 @@ export const companyLocationMaps = "";
 
 export const companyUrl = "https://www.yehovayire.org/";
 
-// payment details
+// payment details Here
 
 export const phonePayNumber = "9980532429";
 
