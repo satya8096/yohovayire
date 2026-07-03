@@ -6,7 +6,10 @@ export const companyAddress = "Kondapur, Hyderabad_500084";
 
 export const companyEmail = "prayer@yehovayire.com";
 
-export const companyWhatsapp = "";
+export const whatsappMessage =
+  "Hello Yehova Yire Ministries, I would like to know more about your ministry.";
+
+export const companyWhatsapp = `https://wa.me/${contactNumber}?text=${encodeURIComponent(whatsappMessage)}`;
 
 export const companyFacebook =
   "https://www.facebook.com/share/1GbALT2L2x/?mibextid=wwXIfr";

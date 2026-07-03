@@ -8,7 +8,7 @@ import "./../Home/Home.css";
 const galleryImages = [
   {
     id: 1,
-    image: require("./../../Assets/IMG_1033.JPG.jpeg"),
+    image: require("./../../Assets/christian-ministry-event.webp"),
     title: "Sunday Worship",
     category: "Worship",
     date: "12 January 2025",
@@ -16,7 +16,7 @@ const galleryImages = [
 
   {
     id: 2,
-    image: require("./../../Assets/IMG_1041.JPG.jpeg"),
+    image: require("./../../Assets/holy-bible-prayer.webp"),
     title: "Prayer Meeting",
     category: "Prayer",
     date: "20 February 2025",
@@ -24,7 +24,7 @@ const galleryImages = [
 
   {
     id: 3,
-    image: require("./../../Assets/IMG_1173.JPG.jpeg"),
+    image: require("./../../Assets/christian-scripture-reading.webp"),
     title: "Youth Fellowship",
     category: "Youth",
     date: "05 March 2025",
@@ -32,7 +32,7 @@ const galleryImages = [
 
   {
     id: 4,
-    image: require("./../../Assets/IMG_1192.JPG.jpeg"),
+    image: require("./../../Assets/christian-ministry-event.webp"),
     title: "Revival Meeting",
     category: "Revival",
     date: "12 April 2025",
@@ -40,7 +40,7 @@ const galleryImages = [
 
   {
     id: 5,
-    image: require("./../../Assets/christian-youth-fellowship.jpeg"),
+    image: require("./../../Assets/christian-youth-fellowship.webp"),
     title: "Christmas Celebration",
     category: "Special",
     date: "25 December 2025",
@@ -48,7 +48,21 @@ const galleryImages = [
 
   {
     id: 6,
-    image: require("./../../Assets/christian-revival-meeting.png"),
+    image: require("./../../Assets/christian-revival-meeting.webp"),
+    title: "Community Outreach",
+    category: "Outreach",
+    date: "18 June 2025",
+  },
+  {
+    id: 7,
+    image: require("./../../Assets/yehova-yire-church-auditorium.webp"),
+    title: "Community Outreach",
+    category: "Outreach",
+    date: "18 June 2025",
+  },
+  {
+    id: 8,
+    image: require("./../../Assets/pastor-j-emmanuel-paul-preaching.webp"),
     title: "Community Outreach",
     category: "Outreach",
     date: "18 June 2025",
@@ -121,7 +135,7 @@ function FeaturedEvent() {
               <div className="col-lg-6">
                 <div className="event-poster">
                   <img
-                    src={require("./../../Assets/christian-youth-fellowship.jpeg")}
+                    src={require("./../../Assets/christian-youth-fellowship.webp")}
                     alt="Revival Conference"
                     className="img-fluid"
                   />

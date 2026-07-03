@@ -25,10 +25,10 @@
   position: relative;
 }
 .hero-slider-1-img {
-  background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner.png");
+  background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner.webp");
 }
 .hero-slider-2-img {
-  background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner_1.PNG");
+  background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner_1.webp");
 }
 .hero-slider-3-img {
   background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner_2.webp");
@@ -126,7 +126,7 @@
     display: none;
   }
   .hero-slider-2-img {
-    background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner_1_mobile.PNG");
+    background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner_1_mobile.webp");
   }
 }
 @media (max-width: 480px) {

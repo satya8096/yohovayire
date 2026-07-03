@@ -1,6 +1,6 @@
 import React from "react";
 import donateBg from "./../../Assets/support-yehova-yire-ministries-donation.webp";
-// import RazorpayButton from "../../Components/RazorpayButton";
+import RazorpayButton from "../../Components/RazorpayButton";
 import { Link } from "react-router-dom";
 import {
   accountName,
@@ -191,7 +191,7 @@ function Donation() {
               </p>
               <div className="qr-wrapper">
                 <img
-                  src={require("./../../Assets/QR_code_for_donation.jpeg")}
+                  src={require("./../../Assets/QR_code_for_donation.webp")}
                   alt="UPI QR"
                   className="qr-image"
                 />
@@ -206,7 +206,7 @@ function Donation() {
                   Enabled App
                 </p>
               </div>
-              {/* <div className="pb-5" id="razorpay-btn">
+              <div className="pb-5" id="razorpay-btn">
                 <div className="payment-guide">
                   <p className="payment-text">
                     Please click the button below to make a secure donation.
@@ -218,7 +218,7 @@ function Donation() {
                   </div>
                 </div>
                 <RazorpayButton />
-              </div> */}
+              </div>
               <div className="upi-box">
                 <div>
                   <small>UPI ID</small>

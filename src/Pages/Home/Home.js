@@ -158,7 +158,7 @@ function Home() {
             <div className="col-lg-6">
               <div className="welcome-images">
                 <img
-                  src={require("./../../Assets/invite-pastor-j-emmanuel-paul.jpeg")}
+                  src={require("./../../Assets/invite-pastor-j-emmanuel-paul.webp")}
                   alt="Church Worship"
                   className="img-main img-fluid"
                 />

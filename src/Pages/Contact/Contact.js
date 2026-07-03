@@ -1,5 +1,5 @@
 import React from "react";
-import heroImg from "./../../Assets/invite-pastor-j-emmanuel-paul.jpeg";
+import heroImg from "./../../Assets/invite-pastor-j-emmanuel-paul.webp";
 import PrayerRequestForm from "../../Components/PrayerRequestForm";
 import InviteMinistryForm from "../../Components/InviteForm";
 import {

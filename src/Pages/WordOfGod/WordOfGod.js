@@ -180,7 +180,7 @@ function DailyBibleVerses() {
           </div>
           <div className="scripture-bible">
             <img
-              src={require("../../Assets/IMG_1033.JPG.jpeg")}
+              src={require("../../Assets/christian-prayer-conference.webp")}
               alt="Holy Bible"
             />
           </div>
