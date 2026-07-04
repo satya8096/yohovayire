@@ -61,7 +61,7 @@ Church Founder
       >
         <div className="about-overlay"></div>
         <div className="container pt-5">
-          <div className="hero-content">
+          <div className="hero-content" data-aos="fade-up">
             <span className="hero-tag">Welcome To {companyName}</span>
             <h4>Growing Together In Faith & God's Love</h4>
             <p>
@@ -159,7 +159,7 @@ Church Founder
                 text: "Sharing the Gospel with people everywhere.",
               },
             ].map((item, index) => (
-              <div className="col-lg-4 col-md-6" key={index}>
+              <div className="col-lg-4 col-md-6" key={index} data-aos="zoom-in">
                 <div className="value-card">
                   <div className="icon">
                     <i className={`fa-solid ${item.icon}`}></i>

@@ -143,33 +143,33 @@ function FeaturedEvent() {
                 </div>
               </div>
               <div className="col-lg-6">
-                <span className="event-tag">
+                <span className="event-tag" data-aos="fade-left">
                   Annual Revival Conference 2026
                 </span>
-                <h4 className="event-title-section1">
+                <h4 className="event-title-section1" data-aos="fade-left">
                   Experience the Power of Worship, Prayer & God's Presence
                 </h4>
-                <p>
+                <p data-aos="fade-left">
                   Join thousands of believers for a powerful weekend filled with
                   worship, biblical teaching, healing prayers and spiritual
                   revival.
                 </p>
                 <div className="event-info">
-                  <div className="info-card">
+                  <div className="info-card" data-aos="fade-left">
                     <i className="fas fa-calendar-alt"></i>
                     <div>
                       <h6>Date</h6>
                       <span>15 August 2026</span>
                     </div>
                   </div>
-                  <div className="info-card">
+                  <div className="info-card" data-aos="fade-left">
                     <i className="fas fa-clock"></i>
                     <div>
                       <h6>Time</h6>
                       <span>6:00 PM</span>
                     </div>
                   </div>
-                  <div className="info-card">
+                  <div className="info-card" data-aos="fade-left">
                     <i className="fas fa-location-dot"></i>
                     <div>
                       <h6>Venue</h6>
@@ -178,8 +178,15 @@ function FeaturedEvent() {
                   </div>
                 </div>
                 <div className="event-buttons">
-                  <button className="btn btn-warning">Register Now</button>
-                  <button className="btn btn-outline-light">Watch Promo</button>
+                  <button className="btn btn-warning" data-aos="fade-left">
+                    Register Now
+                  </button>
+                  <button
+                    className="btn btn-outline-light"
+                    data-aos="fade-left"
+                  >
+                    Watch Promo
+                  </button>
                 </div>
               </div>
             </div>
@@ -193,7 +200,7 @@ function FeaturedEvent() {
       </section>
       <section className="event-gallery-section">
         <div className="container">
-          <div className="gallery-heading">
+          <div className="gallery-heading" data-aos="fade-up">
             <span>Ministry Gallery</span>
             <h4>Witness God's Presence Through Every Gathering</h4>
             <p>
@@ -216,6 +223,7 @@ function FeaturedEvent() {
                 key={item}
                 className={category === item ? "active" : ""}
                 onClick={() => setCategory(item)}
+                data-aos="flip-left"
               >
                 {item}
               </button>
@@ -223,7 +231,12 @@ function FeaturedEvent() {
           </div>
           <div className="gallery-grid">
             {filteredImages.map((item) => (
-              <div className="gallery-card" key={item.id}>
+              <div
+                className="gallery-card"
+                key={item.id}
+                data-aos="fade-up"
+                data-aos-duration="3000"
+              >
                 <img src={item.image} alt={item.title} loading="lazy" />
                 <div className="gallery-overlay">
                   <span>{item.category}</span>

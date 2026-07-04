@@ -31,7 +31,7 @@ function WorshipVideos() {
   const [play, setPlay] = useState(false);
 
   return (
-    <section className="worship-section">
+    <section className="worship-section overflow-hidden">
       <div className="container">
         <div className="section-heading">
           <span>Watch & Worship</span>
@@ -86,6 +86,7 @@ function WorshipVideos() {
 
                     setPlay(false);
                   }}
+                  data-aos="zoom-out-left"
                 >
                   <img
                     src={`https://img.youtube.com/vi/${video.id}/mqdefault.jpg`}

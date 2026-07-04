@@ -73,12 +73,14 @@ function Donation() {
       <div className="container">
         <div className="row">
           <div className="col-lg-6">
-            <span className="hero-tag">❤ Support {companyName}</span>
-            <h4>
+            <span className="hero-tag" data-aos="fade-up">
+              ❤ Support {companyName}
+            </span>
+            <h4 data-aos="fade-up">
               Your Generosity
               <span> Changes Lives</span>
             </h4>
-            <p>
+            <p data-aos="fade-up">
               Every donation made to Yehova Yire Ministries supports our mission
               of sharing the Gospel of Jesus Christ through worship services,
               prayer ministry, biblical teaching, evangelism, youth programs,
@@ -87,10 +89,14 @@ function Donation() {
               expanding the reach of God's Word.
             </p>
             <div className="hero-buttons">
-              <Link className="btn btn-warning">Donate Now</Link>
-              <button className="btn btn-outline-light">Learn More</button>
+              <Link className="btn btn-warning" data-aos="flip-left">
+                Donate Now
+              </Link>
+              <button className="btn btn-outline-light" data-aos="flip-left">
+                Learn More
+              </button>
             </div>
-            <div className="scripture-card">
+            <div className="scripture-card" data-aos="fade-up">
               <i className="fas fa-book-bible"></i>
               <div>
                 <h5>2 Corinthians 9:7</h5>
@@ -113,16 +119,16 @@ function Donation() {
             </div>
             <div className="impact-section mt-5">
               <div className="impact-header">
-                <span>OUR MISSION</span>
-                <h4>Your Gift Makes an Impact</h4>
-                <p>
+                <span data-aos="fade-up">OUR MISSION</span>
+                <h4 data-aos="fade-up">Your Gift Makes an Impact</h4>
+                <p data-aos="fade-up">
                   Every contribution helps us reach more lives with the love of
                   Jesus Christ through worship, outreach, education, and
                   compassionate care.
                 </p>
               </div>
               <div className="row g-4">
-                <div className="col-md-6">
+                <div className="col-md-6" data-aos="fade-up">
                   <div className="impact-card">
                     <div className="impact-icon">
                       <i className="fas fa-church"></i>
@@ -134,7 +140,7 @@ function Donation() {
                     </p>
                   </div>
                 </div>
-                <div className="col-md-6">
+                <div className="col-md-6" data-aos="fade-up">
                   <div className="impact-card">
                     <div className="impact-icon">
                       <i className="fas fa-book-bible"></i>
@@ -146,7 +152,7 @@ function Donation() {
                     </p>
                   </div>
                 </div>
-                <div className="col-md-6">
+                <div className="col-md-6" data-aos="fade-up">
                   <div className="impact-card">
                     <div className="impact-icon">
                       <i className="fas fa-hands-praying"></i>
@@ -158,7 +164,7 @@ function Donation() {
                     </p>
                   </div>
                 </div>
-                <div className="col-md-6">
+                <div className="col-md-6" data-aos="fade-up">
                   <div className="impact-card">
                     <div className="impact-icon">
                       <i className="fas fa-hand-holding-heart"></i>
@@ -171,7 +177,7 @@ function Donation() {
                   </div>
                 </div>
               </div>
-              <div className="quote-box">
+              <div className="quote-box" data-aos="fade-up">
                 <i className="fas fa-quote-left"></i>
                 <p>
                   "Give, and it will be given to you. A good measure, pressed
@@ -184,19 +190,21 @@ function Donation() {
           </div>
           <div className="col-lg-6">
             <div className="donation-card">
-              <h4 className="donation-title">Support {companyName}</h4>
-              <p className="donation-text">
+              <h4 className="donation-title" data-aos="fade-up">
+                Support {companyName}
+              </h4>
+              <p className="donation-text" data-aos="fade-up">
                 Scan the QR Code using any UPI application to make your
                 contribution securely.
               </p>
-              <div className="qr-wrapper">
+              <div className="qr-wrapper" data-aos="fade-up">
                 <img
                   src={require("./../../Assets/QR_code_for_donation.webp")}
                   alt="UPI QR"
                   className="qr-image"
                 />
               </div>
-              <div className="upi-support-card">
+              <div className="upi-support-card" data-aos="fade-up">
                 <div className="upi-icon">
                   <i className="fas fa-qrcode"></i>
                 </div>
@@ -208,10 +216,10 @@ function Donation() {
               </div>
               <div className="pb-5" id="razorpay-btn">
                 <div className="payment-guide">
-                  <p className="payment-text">
+                  <p className="payment-text" data-aos="fade-up">
                     Please click the button below to make a secure donation.
                   </p>
-                  <div className="scroll-arrow">
+                  <div className="scroll-arrow" data-aos="fade-up">
                     <i className="fas fa-chevron-down arrow1"></i>
                     <i className="fas fa-chevron-down arrow2"></i>
                     <i className="fas fa-chevron-down arrow3"></i>
@@ -219,7 +227,7 @@ function Donation() {
                 </div>
                 <RazorpayButton />
               </div>
-              <div className="upi-box">
+              <div className="upi-box" data-aos="zoom-in">
                 <div>
                   <small>UPI ID</small>
                   <h6>{upiId}</h6>
@@ -234,7 +242,7 @@ function Donation() {
                   <i className="fas fa-copy"></i>
                 </button>
               </div>
-              <div className="bank-box">
+              <div className="bank-box" data-aos="zoom-in">
                 <h5>Bank Transfer</h5>
                 <ul>
                   <li>
@@ -251,7 +259,7 @@ function Donation() {
                   </li>
                 </ul>
               </div>
-              <div className="secure-payment">
+              <div className="secure-payment" data-aos="fade-up">
                 <i className="fas fa-shield-alt"></i>
                 100% Safe & Secure Donation
               </div>

@@ -183,15 +183,19 @@ This invitation was submitted through the official Yehova Yire Ministries websit
       <div className="invite-circle circle-three"></div>
       <div className="container">
         <div className="text-center mb-5">
-          <span className="invite-tag">Invite Our Ministry</span>
-          <h4 className="invite-title">Invite {companyName}</h4>
-          <p className="invite-subtitle">
+          <span className="invite-tag" data-aos="fade-up">
+            Invite Our Ministry
+          </span>
+          <h4 className="invite-title" data-aos="fade-up">
+            Invite {companyName}
+          </h4>
+          <p className="invite-subtitle" data-aos="fade-up">
             We would be honored to worship with your church and community.
             Please fill out the form below and our ministry team will contact
             you.
           </p>
         </div>
-        <div className="invite-card">
+        <div className="invite-card" data-aos="zoom-in-up">
           <form onSubmit={handleSubmit}>
             <div className="row">
               <div className="col-md-6 mb-4">

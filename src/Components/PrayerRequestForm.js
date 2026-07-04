@@ -118,14 +118,16 @@ Submitted from Yehova Yire Ministries Website`;
         <div className="row align-items-center gy-5">
           <div className="col-lg-5">
             <div className="prayer-content">
-              <span className="section-tag">Prayer Changes Everything</span>
-              <h4>Share Your Prayer Request</h4>
-              <p>
+              <span className="section-tag" data-aos="fade-up">
+                Prayer Changes Everything
+              </span>
+              <h4 data-aos="fade-up">Share Your Prayer Request</h4>
+              <p data-aos="fade-up">
                 Our dedicated prayer team believes in the power of prayer.
                 Whatever you're facing, we would be honored to stand with you in
                 faith and lift your request before God.
               </p>
-              <div className="verse-box">
+              <div className="verse-box" data-aos="fade-up">
                 <i className="fas fa-book-bible"></i>
                 <div>
                   <h5>Matthew 18:20</h5>
@@ -138,21 +140,21 @@ Submitted from Yehova Yire Ministries Website`;
               <div className="prayer-features">
                 <div className="feature">
                   <i className="fas fa-lock"></i>
-                  <div>
+                  <div data-aos="fade-up">
                     <h6>100% Confidential</h6>
                     <p>Your information remains private.</p>
                   </div>
                 </div>
                 <div className="feature">
                   <i className="fas fa-hands-praying"></i>
-                  <div>
+                  <div data-aos="fade-up">
                     <h6>Prayer Team</h6>
                     <p>Our ministry prays for every request.</p>
                   </div>
                 </div>
                 <div className="feature">
                   <i className="fas fa-heart"></i>
-                  <div>
+                  <div data-aos="fade-up">
                     <h6>Faith & Hope</h6>
                     <p>God is able to do immeasurably more.</p>
                   </div>
@@ -160,7 +162,7 @@ Submitted from Yehova Yire Ministries Website`;
               </div>
             </div>
           </div>
-          <div className="col-lg-7">
+          <div className="col-lg-7" data-aos="zoom-in-up">
             <div className="prayer-form-card">
               <h4>Prayer Request Form</h4>
               <p>Fill out the form below and we'll pray with you.</p>

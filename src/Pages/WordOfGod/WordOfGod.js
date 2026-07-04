@@ -171,20 +171,20 @@ function DailyBibleVerses() {
         <div className="scripture-circle two"></div>
         <div className="container">
           <div className="scripture-heading">
-            <span>TODAY'S SCRIPTURE</span>
-            <h4>God's Word For Your Journey</h4>
-            <p>
+            <span data-aos="fade-up">TODAY'S SCRIPTURE</span>
+            <h4 data-aos="fade-up">God's Word For Your Journey</h4>
+            <p data-aos="fade-up">
               Let today's Scripture strengthen your heart, encourage your faith,
               and remind you of God's everlasting promises.
             </p>
           </div>
-          <div className="scripture-bible">
+          <div className="scripture-bible" data-aos="fade-up">
             <img
               src={require("../../Assets/christian-prayer-conference.webp")}
               alt="Holy Bible"
             />
           </div>
-          <div className="scripture-body">
+          <div className="scripture-body" data-aos="fade-up">
             <div className="big-quote">“</div>
             <h3>{verseOfDay.verse}</h3>
             <div className="gold-divider">
@@ -195,22 +195,22 @@ function DailyBibleVerses() {
             <h4>{verseOfDay.reference}</h4>
           </div>
           <div className="scripture-actions">
-            <button onClick={() => copyVerse(verseOfDay)}>
+            <button onClick={() => copyVerse(verseOfDay)} data-aos="fade-up">
               <i className="fa-regular fa-copy"></i>
               Copy Verse
             </button>
-            <button onClick={() => shareVerse(verseOfDay)}>
+            <button onClick={() => shareVerse(verseOfDay)} data-aos="fade-up">
               <i className="fa-solid fa-share-nodes"></i>
               Share Verse
             </button>
-            <button>
+            <button data-aos="fade-up">
               <i className="fa-solid fa-book-open"></i>
               Read Chapter
             </button>
           </div>
           <div className="reflection-box">
-            <span>Today's Reflection</span>
-            <p>
+            <span data-aos="fade-up">Today's Reflection</span>
+            <p data-aos="fade-up">
               God's Word is living and active. Spend a few quiet moments today
               meditating on this Scripture and allow His truth to guide every
               decision you make.
@@ -221,14 +221,16 @@ function DailyBibleVerses() {
       <section className="searchSection">
         <div className="container">
           <div className="searchWrapper">
-            <span className="searchMini">Explore Scripture</span>
-            <h3>Find God's Word for Every Situation</h3>
-            <p>
+            <span className="searchMini" data-aos="fade-up">
+              Explore Scripture
+            </span>
+            <h3 data-aos="fade-up">Find God's Word for Every Situation</h3>
+            <p data-aos="fade-up">
               Search Bible verses by keyword or browse through carefully
               selected categories to strengthen your faith and encourage your
               heart.
             </p>
-            <div className="searchBox">
+            <div className="searchBox" data-aos="fade-up">
               <i className="fa-solid fa-magnifying-glass"></i>
               <input
                 type="text"
@@ -247,6 +249,7 @@ function DailyBibleVerses() {
                   selectedCategory === category ? "active" : ""
                 }`}
                 onClick={() => setSelectedCategory(category)}
+                data-aos="flip-left"
               >
                 {category}
               </button>
@@ -257,12 +260,12 @@ function DailyBibleVerses() {
       <section className="verseCollection">
         <div className="container">
           <div className="sectionTitle">
-            <span>Scripture Collection</span>
-            <h3>Browse Bible Verses</h3>
+            <span data-aos="fade-up">Scripture Collection</span>
+            <h3 data-aos="fade-up">Browse Bible Verses</h3>
           </div>
           <div className="row g-4">
             {filteredVerses.slice(0, visibleCount).map((item, index) => (
-              <div className="col-lg-4 col-md-6" key={index}>
+              <div className="col-lg-4 col-md-6" key={index} data-aos="flip-up">
                 <div className="verseItem">
                   <div className="verseTop">
                     <span className="verseCategory">{item.category}</span>
@@ -296,6 +299,7 @@ function DailyBibleVerses() {
               <button
                 className="btn"
                 onClick={() => setVisibleCount(visibleCount + 6)}
+                data-aos="flip-left"
               >
                 Load More Scriptures
               </button>
@@ -306,13 +310,13 @@ function DailyBibleVerses() {
       <section className="prayerCTA">
         <div className="container">
           <div className="ctaContent">
-            <span>Need Someone To Pray With You?</span>
-            <h3>God Listens To Every Prayer</h3>
-            <p>
+            <span data-aos="fade-up">Need Someone To Pray With You?</span>
+            <h3 data-aos="fade-up">God Listens To Every Prayer</h3>
+            <p data-aos="fade-up">
               No matter what you are going through, our ministry would be
               honored to stand with you in prayer.
             </p>
-            <a href="/contact" className="btn btn-warning">
+            <a href="/contact" className="btn btn-warning" data-aos="flip-left">
               Submit Prayer Request
             </a>
           </div>

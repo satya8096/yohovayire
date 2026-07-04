@@ -23,6 +23,7 @@
   align-items: center;
   justify-content: center;
   position: relative;
+  background-attachment: fixed;
 }
 .hero-slider-1-img {
   background-image: url("./../../Assets/yehova-yire-ministries-church-hero-banner.webp");

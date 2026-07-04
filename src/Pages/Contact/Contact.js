@@ -85,25 +85,35 @@ Bible Teaching
         <div className="container">
           <div className="row align-items-center gy-5">
             <div className="col-lg-7">
-              <span className="hero-badge">✨ Connect With {companyName}</span>
-              <h4>
+              <span className="hero-badge" data-aos="fade-up">
+                ✨ Connect With {companyName}
+              </span>
+              <h4 data-aos="fade-up">
                 We Would Love
                 <span className="mt-3">To Pray With You</span>
               </h4>
-              <p>
+              <p data-aos="fade-up">
                 Whether you have a prayer request, want to invite our ministry,
                 or simply wish to connect with us, we are here to serve you with
                 love, faith, and compassion.
               </p>
               <div className="hero-buttons">
-                <a href="#prayer" className="btn btn-warning">
+                <a
+                  href="#prayer"
+                  className="btn btn-warning"
+                  data-aos="flip-left"
+                >
                   Prayer Request
                 </a>
-                <a href="#invite" className="btn btn-outline-light">
+                <a
+                  href="#invite"
+                  className="btn btn-outline-light"
+                  data-aos="flip-left"
+                >
                   Invite Ministry
                 </a>
               </div>
-              <div className="hero-verse">
+              <div className="hero-verse" data-aos="fade-up">
                 <i className="fas fa-book-bible"></i>
                 <div>
                   <h6>Philippians 4:6</h6>
@@ -115,7 +125,7 @@ Bible Teaching
                 </div>
               </div>
             </div>
-            <div className="col-lg-5">
+            <div className="col-lg-5" data-aos="zoom-in-up">
               <div className="contact-glass-card">
                 <div className="contact-icon">
                   <i className="fas fa-church"></i>

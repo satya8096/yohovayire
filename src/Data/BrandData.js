@@ -2,7 +2,8 @@ export const companyName = "Yehova Yire Ministries";
 
 export const contactNumber = +919980532429;
 
-export const companyAddress = "Kondapur, Hyderabad_500084";
+export const companyAddress =
+  "#329 , 7th cross 2nd Floor Kalyan Nagar , Nagarabhavi 1st stage Bangalore 4600 72";
 
 export const companyEmail = "prayer@yehovayire.com";
 

@@ -71,7 +71,7 @@ function Home() {
             <div className="hero-slide hero-slider-1-img">
               <div className="overlay"></div>
               <div className="container">
-                <div className="hero-content">
+                <div className="hero-content" data-aos="fade-up">
                   <span className="hero-tag">Welcome To {companyName}</span>
                   <h3>
                     Transforming Lives Through Faith, <br /> Worship & Prayer
@@ -166,14 +166,15 @@ function Home() {
                   src={require("./../../Assets/pastor-j-emmanuel-paul-yehova-yire-ministries.webp")}
                   alt="Prayer"
                   className="img-second img-fluid"
+                  data-aos="flip-left"
                 />
-                <div className="experience-box">
+                <div className="experience-box" data-aos="flip-right">
                   <h2>{new Date().getFullYear() - 2018}+</h2>
                   <span>Years of Ministry</span>
                 </div>
               </div>
             </div>
-            <div className="col-lg-6">
+            <div className="col-lg-6 overflow-hidden">
               <span className="section-subtitle">
                 Welcome to {companyName} – Worship, Prayer & Growing in Christ
               </span>
@@ -196,7 +197,7 @@ function Home() {
                 and transformed.
               </p>
               <div className="row mt-4">
-                <div className="col-sm-6 mb-3">
+                <div className="col-sm-6 mb-3" data-aos="zoom-in-left">
                   <div className="feature-card">
                     <i className="fas fa-cross"></i>
                     <div>
@@ -205,7 +206,7 @@ function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="col-sm-6 mb-3">
+                <div className="col-sm-6 mb-3" data-aos="zoom-in-left">
                   <div className="feature-card">
                     <i className="fas fa-hands-praying"></i>
                     <div>
@@ -214,7 +215,7 @@ function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="col-sm-6 mb-3">
+                <div className="col-sm-6 mb-3" data-aos="zoom-in-left">
                   <div className="feature-card">
                     <i className="fa-solid fa-users"></i>
                     <div>
@@ -223,7 +224,7 @@ function Home() {
                     </div>
                   </div>
                 </div>
-                <div className="col-sm-6 mb-3">
+                <div className="col-sm-6 mb-3" data-aos="zoom-in-left">
                   <div className="feature-card">
                     <i className="fas fa-dove"></i>
                     <div>
@@ -277,21 +278,29 @@ function Home() {
               </div>
               <div className="col-lg-5">
                 <div className="faith-right">
-                  <div className="stat-box">
-                    <h3>5000+</h3>
-                    <span>Lives Touched</span>
+                  <div data-aos="zoom-in">
+                    <div className="stat-box">
+                      <h3>5000+</h3>
+                      <span>Lives Touched</span>
+                    </div>
                   </div>
-                  <div className="stat-box">
-                    <h3>300+</h3>
-                    <span>Worship Services</span>
+                  <div data-aos="zoom-in">
+                    <div className="stat-box">
+                      <h3>300+</h3>
+                      <span>Worship Services</span>
+                    </div>
                   </div>
-                  <div className="stat-box">
-                    <h3>1500+</h3>
-                    <span>Prayer Requests</span>
+                  <div data-aos="zoom-in">
+                    <div className="stat-box">
+                      <h3>1500+</h3>
+                      <span>Prayer Requests</span>
+                    </div>
                   </div>
-                  <div className="stat-box">
-                    <h3>24/7</h3>
-                    <span>Prayer Support</span>
+                  <div data-aos="zoom-in">
+                    <div className="stat-box">
+                      <h3>24/7</h3>
+                      <span>Prayer Support</span>
+                    </div>
                   </div>
                 </div>
               </div>
